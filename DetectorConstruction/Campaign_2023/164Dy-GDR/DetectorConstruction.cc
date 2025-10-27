@@ -412,7 +412,7 @@ G4VPhysicalVolume *DetectorConstruction::Construct() {
 
     auto *target164DyMaterialSolid = new G4Tubs("target164DyMaterialSolid", 0, target164DyContainerInnerDiameter / 2., target164DyContainerInnerLength / 2., 0., twopi);
     auto *target164DyMaterialLogical = new G4LogicalVolume(target164DyMaterialSolid, target164DyMaterial, "target164DyMaterialLogical");
-    new G4PVPlacement(nullptr, G4ThreeVector(0, 0, -target164DyContainerBottomLength / 2. + target164DyContainerLidLength / 2.), target164DyMaterialLogical, "target164DyMaterial", target164DyContainerLogical, false, 0);
+    new G4PVPlacement(nullptr, G4ThreeVector(0, 0, -target164DyContainerBottomLength / 2. + target164DyContainerLidLength / 2. - beamPipeZ), target164DyMaterialLogical, "target164DyMaterial", beamPipeVacuumLogical, false, 0);
     target164DyMaterialLogical->SetVisAttributes(yellow);
 
     auto *target164DyMaterialIrradiatedSolid = new G4Tubs("target164DyMaterialIrradiatedSolid", 0, std::min(beamDiameterAtTargetPos, target164DyContainerInnerDiameter) / 2., target164DyContainerInnerLength / 2., 0., twopi);
@@ -487,7 +487,7 @@ G4VPhysicalVolume *DetectorConstruction::Construct() {
 
     auto *target140CeMaterialSolid = new G4Tubs("target140CeMaterialSolid", 0, target140CeContainerInnerDiameter / 2., target140CeContainerInnerLength / 2., 0., twopi);
     auto *target140CeMaterialLogical = new G4LogicalVolume(target140CeMaterialSolid, target140CeMaterial, "target140CeMaterialLogical");
-    new G4PVPlacement(nullptr, G4ThreeVector(0, 0, -target140CeContainerBottomLength / 2. + target140CeContainerLidLength / 2.), target140CeMaterialLogical, "target140CeMaterial", target140CeContainerLogical, false, 0);
+    new G4PVPlacement(nullptr, G4ThreeVector(0, 0, -target140CeContainerBottomLength / 2. + target140CeContainerLidLength / 2. - beamPipeZ), target140CeMaterialLogical, "target140CeMaterial", beamPipeVacuumLogical, false, 0);
     target140CeMaterialLogical->SetVisAttributes(yellow);
 
     auto *target140CeMaterialIrradiatedSolid = new G4Tubs("target140CeMaterialIrradiatedSolid", 0, std::min(beamDiameterAtTargetPos, target140CeContainerInnerDiameter) / 2., target140CeContainerInnerLength / 2., 0., twopi);
@@ -579,7 +579,7 @@ G4VPhysicalVolume *DetectorConstruction::Construct() {
     new G4PVPlacement(nullptr, G4ThreeVector(0, 0, 0), targetNatSiMaterialIrradiatedLogical, "targetNatSiMaterialIrradiated", targetNatSiMaterialLogical, false, 0);
     targetNatSiMaterialIrradiatedLogical->SetVisAttributes(orange);
 
-  } else if (TARGET == "NONE") {
+  } else if (TARGET == "None") {
 
   } else {
     G4cerr << "ERROR: Unknown TARGET '" << TARGET << "' was requested for the DetectorConstruction! Aborting..." << G4endl;

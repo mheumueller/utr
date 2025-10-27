@@ -6,7 +6,7 @@
 ## This macro is an example of using utrwrapper.py to prepare utr for and execute an efficiency simulation looping over the source energy
 
 #[generalConfig]
-#outputDir=output/Efficiency_evenhigher
+#outputDir=output/BlaBla
 
 #[environmentVariables]
 #filenamePrefix=Efficiency_
