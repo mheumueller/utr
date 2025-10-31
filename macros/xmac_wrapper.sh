@@ -16,6 +16,8 @@
 ./OutputProcessing/utrwrapper.py macros/GDR_Exp_natC_lin_pol_1+_to_2+_decay.xmac
 ./OutputProcessing/utrwrapper.py macros/GDR_Exp_natC_lin_pol_1-_to_0+_decay.xmac
 ./OutputProcessing/utrwrapper.py macros/GDR_Exp_natSi_circ_pol_1+_to_0+_decay.xmac
+./OutputProcessing/utrwrapper.py macros/GDR_Exp_natSi_circ_pol_1+_to_2+_decay.xmac
 ./OutputProcessing/utrwrapper.py macros/GDR_Exp_natSi_lin_pol_1+_to_0+_decay.xmac
+./OutputProcessing/utrwrapper.py macros/GDR_Exp_natSi_lin_pol_1+_to_2+_decay.xmac
 ./OutputProcessing/utrwrapper.py macros/GDR_Exp_natSi_lin_pol_1-_to_0+_decay.xmac
 ./OutputProcessing/utrwrapper.py macros/GDR_Exp_Efficiency.xmac
