@@ -5,7 +5,7 @@
 
 
 #[generalConfig]
-#outputDir=output/middle_statistics/GDR_Exp_natC_circ_pol_1+_to_2+_decay
+#outputDir=output/high_statistics/GDR_Exp_natC_circ_pol_1+_to_2+_decay
 #ensureTerminalMultiplexer=True
 #getHistogramExe=getHistogram-Eventwise
 ##threads=200 # Number of threads to run utr and make with (Default: System's CPU count)
@@ -13,8 +13,8 @@
 
 #[environmentVariables]
 #filenamePrefix=GDR_Exp_natC_circ_pol_1+_to_2+_decay_E=
-#filenameSuffix=MeV_n=100000000
-#beamOnStatistics=100000000
+#filenameSuffix=MeV_n=500000000
+#beamOnStatistics=500000000
 #filenameTemplate={filenamePrefix}{loopVar}{filenameSuffix}
 #setterCmd=/ang/energy {loopVar} MeV
 
